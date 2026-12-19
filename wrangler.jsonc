@@ -1,0 +1,7 @@
+{
+  "name": "techies-studio",
+  "compatibility_date": "2026-11-29",
+  "account_id": "b00ffbd6eec7f65806b3842a80e3993c",
+  "assets": { "directory": ".", "not_found_handling": "404-page" },
+  "routes": [ { "pattern": "techiesstudio.prompttechies.in", "custom_domain": true } ]
+}

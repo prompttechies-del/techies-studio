@@ -1,0 +1,9 @@
+.git
+.github
+_src
+wrangler.jsonc
+.wrangler
+.assetsignore
+vercel.json
+.vercelignore
+node_modules
