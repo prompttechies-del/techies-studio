@@ -8,7 +8,7 @@ From the first idea to the final interaction, we design and build your digital p
 
 - Name: TECHIES STUDIO (TECHIES STUDIO), spelled with one S. Tesseract is a geometric concept associated with a fourth dimension. For the agency, the name represents thinking beyond the obvious, exploring new dimensions of digital experiences, and building work that goes beyond ordinary websites. Not affiliated with other companies or software named Tesseract.
 - Tagline: Build beyond the ordinary.
-- Founder: [Saahil](https://techiesstudio.in/who-we-are/#founder) — Founder · Product Designer · Business & Technology
+- Founder: [Saahil](https://techiesstudio.in/who-we-are/#founder) — Founder · Web Designer & Developer · AI & Automation
 - Website: https://techiesstudio.in/
 - Where we work: Remotely, with businesses, founders and teams across India and worldwide.
 
@@ -44,7 +44,7 @@ We make complex things feel simple.
 
 ## The founder
 
-Saahil Zameer Shaik — Founder · Product Designer · Business & Technology.
+Saahil Zameer Shaik — Founder · Web Designer & Developer · AI & Automation.
 Saahil Zameer Shaik is the founder of TECHIES STUDIO, a Prompt Techies company. He leads every project personally, from the first conversation to launch.
 
 ## Frequently asked questions
