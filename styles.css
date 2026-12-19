@@ -27,3 +27,14 @@
 @keyframes tsm-orbit{0%{opacity:0;transform:rotate(-200deg)}20%{opacity:1}100%{opacity:1;transform:rotate(0)}}
 @keyframes tsm-glow{40%{opacity:1}100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.tsm__ring,.tsm__spark,.tsm__orbit{animation:none;stroke-dashoffset:0;transform:none;opacity:1}}
+
+/* TECHIES STUDIO brand accent */
+:root{--ts-acc:#2ee6c5;--ts-acc2:#7cf6ff}
+::selection{background:var(--ts-acc);color:#000}
+.page-home h1 .hero__l2,.page-home h1 em,.page-home h1 strong{color:var(--ts-acc)}
+.bel__num{background:linear-gradient(90deg,var(--ts-acc),var(--ts-acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hdr-brand svg circle,.tsm__dot{fill:var(--ts-acc)!important}
+.tsm__glow{background:radial-gradient(circle,rgba(46,230,197,.35),transparent 60%)!important}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ts-acc)!important;outline-offset:3px}
+.fdr-roles,.fdr-role{color:inherit}
+.fdr-roles__sep{color:var(--ts-acc)}
