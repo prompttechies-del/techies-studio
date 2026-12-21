@@ -1,15 +1,17 @@
 # TECHIES STUDIO
 
+> TECHIES STUDIO (part of Prompt Techies Pvt Ltd) is a website design, web and app development, SEO, AI automation and digital marketing agency in India, founded by Saahil Zameer Shaik. Site: https://techiesstudio.prompttechies.in/ . Contact: https://techiesstudio.prompttechies.in/contact/
+
 > TECHIES STUDIO (TECHIES STUDIO) is a creative website design and development agency: a digital creative studio focused on design, technology and experiences. TECHIES STUDIO designs and codes fast, story-led websites for brands that are ready to grow, built from scratch, with AI where it saves you time.
 
 Tell us your goal. We plan the story, design every screen, write the code and launch, usually in 2 to 4 weeks.
 
 ## Key facts
 
-- Name: TECHIES STUDIO (TECHIES STUDIO), spelled with one S. Tesseract is a geometric concept associated with a fourth dimension. For the agency, the name represents thinking beyond the obvious, exploring new dimensions of digital experiences, and building work that goes beyond ordinary websites. Not affiliated with other companies or software named Tesseract.
+- Name: TECHIES STUDIO (TECHIES STUDIO), spelled with one S. TECHIES STUDIO is the creative studio of Prompt Techies Pvt Ltd: a team of techies who design, code and market websites, apps and AI tools for businesses in India and worldwide.
 - Tagline: Built to be remembered.
-- Founder: [Saahil](https://techiesstudio.in/who-we-are/#founder) — Founder · Web Designer & Developer · AI & Automation
-- Website: https://techiesstudio.in/
+- Founder: [Saahil](https://techiesstudio.prompttechies.in/who-we-are/#founder) — Founder · Web Designer & Developer · AI & Automation
+- Website: https://techiesstudio.prompttechies.in/
 - Where we work: Remotely, with businesses, founders and teams across India and worldwide.
 
 ## What we create
@@ -61,7 +63,7 @@ Saahil Zameer Shaik is the founder of TECHIES STUDIO, a Prompt Techies Pvt Ltd c
 - **How does a project work?** Understand, define, explore, design, refine, build, test, launch and evolve. We take the time to understand, explore, design, build and refine.
 - **What happens after launch?** Launch is not the end. Businesses change, and your website should be able to change with them. We can continue supporting, improving and evolving your digital experience as your business grows.
 - **How involved will we be?** We communicate, share progress, ask questions, listen to feedback and build together — because the best results happen when the client isn't just watching the process. They're part of it.
-- **What does the name TECHIES STUDIO mean?** Tesseract is a geometric concept associated with a fourth dimension. For the agency, the name represents thinking beyond the obvious, exploring new dimensions of digital experiences, and building work that goes beyond ordinary websites.
+- **What does the name TECHIES STUDIO mean?** TECHIES STUDIO is the creative studio of Prompt Techies Pvt Ltd: a team of techies who design, code and market websites, apps and AI tools for businesses in India and worldwide.
 
 ## The work
 Fan pieces are unofficial and not affiliated with the rights holders.
@@ -98,10 +100,10 @@ Fan pieces are unofficial and not affiliated with the rights holders.
 
 ## Pages
 
-- [Home](https://techiesstudio.in/): TECHIES STUDIO designs and builds interactive, tailor-made websites and digital experiences for businesses across India and worldwide.
-- [Who we are](https://techiesstudio.in/who-we-are/): TECHIES STUDIO is a digital creative studio focused on design, technology and experiences, working with businesses, founders and teams that want to be different.
-- [What we create](https://techiesstudio.in/what-we-create/): Website design & UI/UX, development, landing pages, e-commerce, interactive & 3D, brand identity, product & SaaS, AI & automation and digital strategy.
-- [Our approach](https://techiesstudio.in/our-approach/): Our website process in nine steps: understand, define, explore, design, refine, build, test, launch and evolve. Great work doesn’t happen in one step.
-- [The work](https://techiesstudio.in/work/): Our portfolio of client websites, e-commerce stores and self-initiated concepts, including SaaS landing pages, by TECHIES STUDIO.
-- [Client stories](https://techiesstudio.in/client-stories/): We believe the best measure of our work is what our clients think after working with us. Good work starts with good collaboration.
-- [Contact](https://techiesstudio.in/contact/): Have an idea, a new business or a website that needs a complete rethink? Tell us what you have in mind — you don’t need a perfect brief.
+- [Home](https://techiesstudio.prompttechies.in/): TECHIES STUDIO designs and builds interactive, tailor-made websites and digital experiences for businesses across India and worldwide.
+- [Who we are](https://techiesstudio.prompttechies.in/who-we-are/): TECHIES STUDIO is a digital creative studio focused on design, technology and experiences, working with businesses, founders and teams that want to be different.
+- [What we create](https://techiesstudio.prompttechies.in/what-we-create/): Website design & UI/UX, development, landing pages, e-commerce, interactive & 3D, brand identity, product & SaaS, AI & automation and digital strategy.
+- [Our approach](https://techiesstudio.prompttechies.in/our-approach/): Our website process in nine steps: understand, define, explore, design, refine, build, test, launch and evolve. Great work doesn’t happen in one step.
+- [The work](https://techiesstudio.prompttechies.in/work/): Our portfolio of client websites, e-commerce stores and self-initiated concepts, including SaaS landing pages, by TECHIES STUDIO.
+- [Client stories](https://techiesstudio.prompttechies.in/client-stories/): We believe the best measure of our work is what our clients think after working with us. Good work starts with good collaboration.
+- [Contact](https://techiesstudio.prompttechies.in/contact/): Have an idea, a new business or a website that needs a complete rethink? Tell us what you have in mind — you don’t need a perfect brief.

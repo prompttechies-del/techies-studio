@@ -10,7 +10,7 @@
           "value": "techies-studio.pro"
         }
       ],
-      "destination": "https://techiesstudio.in/$1",
+      "destination": "https://techiesstudio.prompttechies.in/$1",
       "permanent": true
     },
     {
@@ -21,7 +21,7 @@
           "value": "www.techies-studio.pro"
         }
       ],
-      "destination": "https://techiesstudio.in/$1",
+      "destination": "https://techiesstudio.prompttechies.in/$1",
       "permanent": true
     },
     {
@@ -32,7 +32,7 @@
           "value": "www.techiesstudio.in"
         }
       ],
-      "destination": "https://techiesstudio.in/$1",
+      "destination": "https://techiesstudio.prompttechies.in/$1",
       "permanent": true
     },
     {
@@ -43,7 +43,7 @@
           "value": "techies-studio.vercel.app"
         }
       ],
-      "destination": "https://techiesstudio.in/$1",
+      "destination": "https://techiesstudio.prompttechies.in/$1",
       "permanent": true
     },
     {
@@ -92,7 +92,7 @@
         },
         {
           "key": "Access-Control-Allow-Origin",
-          "value": "https://techiesstudio.in"
+          "value": "https://techiesstudio.prompttechies.in"
         },
         {
           "key": "Content-Security-Policy",

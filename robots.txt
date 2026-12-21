@@ -29,4 +29,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://techiesstudio.in/sitemap.xml
+Sitemap: https://techiesstudio.prompttechies.in/sitemap.xml
