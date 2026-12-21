@@ -21,6 +21,7 @@ Tell us your goal. We plan the story, design every screen, write the code and la
 - Brand Kits & Identity: Your brand should feel consistent everywhere. We design your logo and build the brand kit around it: every logo file, your colours, your typefaces and the guidelines that keep them consistent. (Logo Design, Brand Kits, Brand Guidelines, Colour Systems, Typography, Logo Animation, Digital Identity)
 - Apps & SaaS: Apps people actually want to use. We design and build web and mobile apps, from the first user flow to the working product: SaaS platforms, dashboards and the tools behind them. (Mobile Apps, Web Apps, SaaS Platforms, Dashboards, User Flows, Prototypes, Design Systems)
 - AI & Automation: Make your business work smarter. (AI Experiences, Workflow Automation, AI Interfaces, Internal Tools, Intelligent Dashboards, API Integrations)
+- Digital Marketing: Get your brand seen by the right people. (Instagram Growth, Meta & Google Ads, SEO, Content & Reels, Brand Campaigns, Analytics & Reports)
 - Digital Strategy: Before we build, we think. (Digital Positioning, Website Strategy, User Research, Competitor Analysis, Content Structure, Conversion Strategy)
 
 ## How we work
